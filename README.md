@@ -37,6 +37,7 @@ I'm a Computer Science student interested in understanding how software works un
 
 | Project | Description |
 |---|---|
+| [CodeMentorAI](https://github.com/bytebysam/CodeMentorAI) | An AI-assisted coding learning platform built with Java, Spring Boot, React, MySQL, and Google Gemini, featuring code analysis and progressive hints. |
 | [Mystery Analyzer](https://github.com/bytebysam/mystery-analyzer) | A detective investigation game developed as a Data Structures and Algorithms project. |
 | [LinkLens](https://github.com/bytebysam/LinkLens) | A Java-based web crawler project. |
 | [Dependency Night Watch](https://github.com/bytebysam/Dependency-Night-Watch) | Exploring dependency analysis and developer tooling. |
