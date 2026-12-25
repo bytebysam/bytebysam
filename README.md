@@ -28,8 +28,10 @@ I'm a Computer Science student interested in understanding how software works un
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,mysql,sqlite,git,github,linux,vscode&perline=7" alt="Technology icons: C, C++, Java, Python, HTML, CSS, JavaScript, MySQL, SQLite, Git, GitHub, Linux and VS Code">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,mysql,git,github,linux,vscode&perline=6" alt="Technology icons: C, C++, Java, HTML, CSS, JavaScript, MySQL, Git, GitHub, Linux and VS Code">
 </p>
+
+**Currently exploring:** Python, Django, and UI/UX design.
 
 ## Selected Projects
 
@@ -46,10 +48,6 @@ I'm a Computer Science student interested in understanding how software works un
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=bytebysam&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=C05A78&icon_color=55C5D5&text_color=9A93A3" alt="GitHub profile statistics">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bytebysam&layout=compact&hide_border=true&theme=transparent&title_color=C05A78&text_color=9A93A3" alt="Most used languages">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bytebysam&hide_border=true&background=00000000&ring=C05A78&fire=55C5D5&currStreakLabel=C05A78" alt="GitHub contribution streak">
 </p>
 
 ## Current Direction
