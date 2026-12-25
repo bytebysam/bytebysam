@@ -1,41 +1,63 @@
-# Hey, I'm Samriddhi
+<!--
+  Profile README for github.com/bytebysam
+  Theme-aware SVG hero: dark.svg / light.svg
+-->
 
-> **Computer Science Student | C++ | OOP | DBMS**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+    <img src="./dark.svg" alt="Samriddhi — Computer Science Student, building and learning through software projects." width="100%">
+  </picture>
+</p>
 
-I'm a Computer Science student focused on building strong programming
-fundamentals and understanding how software works.
+<p align="center">
+  <a href="https://github.com/bytebysam"><img src="https://img.shields.io/badge/GitHub-bytebysam-181717?style=flat-square&logo=github" alt="GitHub profile"></a>
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-8B1E3F?style=flat-square" alt="Focus: Software Development">
+  <img src="https://img.shields.io/badge/Approach-Learn%20by%20Building-23899B?style=flat-square" alt="Approach: Learn by building">
+</p>
+
+## About
+
+I'm a Computer Science student interested in understanding how software works under the hood. I enjoy strengthening my programming fundamentals, solving problems, and turning ideas into practical projects.
+
+- Learning through hands-on software projects.
+- Interested in backend development, databases, and problem solving.
+- Exploring web technologies, UI/UX, and data/AI projects.
+
+## Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,mysql,sqlite,git,github,linux,vscode&perline=7" alt="Technology icons: C, C++, Java, Python, HTML, CSS, JavaScript, MySQL, SQLite, Git, GitHub, Linux and VS Code">
+</p>
+
+## Selected Projects
+
+| Project | Description |
+|---|---|
+| [Mystery Analyzer](https://github.com/bytebysam/mystery-analyzer) | A detective investigation game developed as a Data Structures and Algorithms project. |
+| [LinkLens](https://github.com/bytebysam/LinkLens) | A Java-based web crawler project. |
+| [Dependency Night Watch](https://github.com/bytebysam/Dependency-Night-Watch) | Exploring dependency analysis and developer tooling. |
+| [AI Fake News Detection](https://github.com/bytebysam/AI-Fake-News-Detection) | An AI/ML project focused on fake-news detection. |
+| [AI Phishing Email Detection](https://github.com/bytebysam/AI-Phishing-Email-Detection) | An AI/ML project focused on identifying phishing emails. |
+
+## GitHub Overview
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bytebysam&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=C05A78&icon_color=55C5D5&text_color=9A93A3" alt="GitHub profile statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bytebysam&layout=compact&hide_border=true&theme=transparent&title_color=C05A78&text_color=9A93A3" alt="Most used languages">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bytebysam&hide_border=true&background=00000000&ring=C05A78&fire=55C5D5&currStreakLabel=C05A78" alt="GitHub contribution streak">
+</p>
+
+## Current Direction
+
+Strengthening core computer science concepts, building practical software, and exploring how thoughtful engineering turns ideas into useful tools.
 
 ---
 
-## What I Know
-
-- C++
-- Object-Oriented Programming (OOP)
-- SQL
-
-## Currently Learning
-
-- Java
-- SQL & Database Management Systems
-- Unix / Linux
-- UI/UX Design
-
-## Areas I'm Interested In
-
-- Database Systems
-- Software Development
-- Backend Development
-- Problem Solving
-
----
-
-### Current Focus
-
-**Building strong fundamentals, learning consistently, and turning what I learn
-into real projects.**
-
----
-
-### Skills
-
-`C++` `OOP` `DBMS` `Java` `SQL` `Unix` `UI/UX`
+<p align="center">
+  <sub>Build with curiosity. Learn by doing. Improve continuously.</sub>
+</p>
