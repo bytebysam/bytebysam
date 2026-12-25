@@ -14,7 +14,7 @@ Currently exploring Python, Django, and UI/UX.
 
 - [CodeMentorAI](https://github.com/bytebysam/CodeMentorAI) — A coding-learning platform with AI-assisted code analysis and progressive hints.
 - [Mystery Analyzer](https://github.com/bytebysam/mystery-analyzer) — A detective-style investigation game built around DSA concepts.
-- [LinkLens](https://github.com/bytebysam/LinkLens) — A Java-based web crawler.
+- [LinkLens](https://github.com/bytebysam/LinkLens) — A web crawling and image discovery application built with Java, Spring Boot, React, and SearXNG.
 - [Dependency Night Watch](https://github.com/bytebysam/Dependency-Night-Watch) — A project exploring dependency analysis and developer tooling.
 - [AI Fake News Detection](https://github.com/bytebysam/AI-Fake-News-Detection)
 - [AI Phishing Email Detection](https://github.com/bytebysam/AI-Phishing-Email-Detection)
