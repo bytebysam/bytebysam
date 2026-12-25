@@ -19,11 +19,9 @@
 
 ## About
 
-I'm a Computer Science student interested in understanding how software works under the hood. I enjoy strengthening my programming fundamentals, solving problems, and turning ideas into practical projects.
+I'm a Computer Science student interested in software engineering and building practical applications. I enjoy working across programming, backend systems, databases, and web technologies while strengthening my understanding of core computer science concepts.
 
-- Learning through hands-on software projects.
-- Interested in backend development, databases, and problem solving.
-- Exploring web technologies, UI/UX, and data/AI projects.
+I also like exploring different areas of technology, taking on unfamiliar problems, and pursuing research-oriented work through independent projects.
 
 ## Technologies
 
