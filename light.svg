@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-labelledby="title desc">
+<title id="title">Samriddhi — developer profile</title><desc id="desc">A clean terminal-inspired profile showing a computer science student focused on programming, backend development, databases and problem solving.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbf8f6"/><stop offset=".58" stop-color="#f1edf2"/><stop offset="1" stop-color="#edf5f6"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8f2342"/><stop offset=".55" stop-color="#b64b6d"/><stop offset="1" stop-color="#23899b"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".97"/><stop offset="1" stop-color="#f8f5f8" stop-opacity=".98"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#6b5264" stroke-opacity=".07" stroke-width="1"/></pattern>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#463345" flood-opacity=".10"/></filter>
+ <clipPath id="clip"><rect x="14" y="14" width="1152" height="582" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1180" height="610" fill="url(#bg)"/><rect width="1180" height="610" fill="url(#grid)"/>
+<circle cx="190" cy="290" r="190" fill="#a52b48" opacity=".07"/><circle cx="1010" cy="420" r="220" fill="#28a6bb" opacity=".07"/>
+<rect x="14" y="14" width="1152" height="582" rx="22" fill="none" stroke="#c9b8c4"/>
+<rect x="14" y="14" width="1152" height="48" fill="#eee8ed"/>
+<circle cx="42" cy="38" r="6" fill="#d85e69"/><circle cx="64" cy="38" r="6" fill="#d5aa55"/><circle cx="86" cy="38" r="6" fill="#68a77e"/>
+<text x="112" y="43" fill="#665766" font-family="monospace" font-size="13">samriddhi@profile: ~</text><text x="1105" y="43" text-anchor="end" fill="#38835e" font-family="monospace" font-size="12">● ONLINE</text>
+<rect x="38" y="84" width="390" height="474" rx="16" fill="url(#panel)" stroke="#d6c4d0" filter="url(#shadow)"/>
+<text x="66" y="120" fill="#922d4c" font-family="monospace" font-size="12" letter-spacing="2">01 / VISUAL.MAP</text><path d="M66 139H398" stroke="#d8b9c8"/>
+<g transform="translate(84 174)" fill="none" stroke="url(#accent)" stroke-width="1.6">
+ <path d="M0 105H270M135 0V210" stroke-opacity=".35" stroke-dasharray="3 7"/><circle cx="135" cy="105" r="84" stroke-opacity=".7"/><circle cx="135" cy="105" r="65" stroke-opacity=".5" stroke-dasharray="2 7"/>
+ <path d="M135 21V52M135 158V189M51 105H82M188 105H219" stroke-opacity=".8"/><path d="M135 69l18 18-18 18-18-18z" fill="#a52b48" fill-opacity=".12" stroke="#a52b48"/>
+ <path d="M135 105l-42 44M135 105l49-36M135 105l13 61" stroke-opacity=".65"/><circle cx="93" cy="149" r="5" fill="#a52b48"/><circle cx="184" cy="69" r="5" fill="#23899b"/><circle cx="148" cy="166" r="5" fill="#b58b3e"/><circle cx="135" cy="105" r="8" fill="#a52b48"/>
+</g>
+<text x="233" y="411" text-anchor="middle" fill="#655565" font-family="monospace" font-size="12" letter-spacing="3">BUILD • LEARN • ITERATE</text><text x="233" y="452" text-anchor="middle" fill="#211923" font-family="monospace" font-size="21" font-weight="bold">Curious by design.</text><text x="233" y="478" text-anchor="middle" fill="#786b7a" font-family="monospace" font-size="12">Turning fundamentals into projects.</text><text x="66" y="526" fill="#922d4c" font-family="monospace" font-size="12">$</text><text x="82" y="526" fill="#514653" font-family="monospace" font-size="12">build --learn --repeat</text>
+<rect x="450" y="84" width="692" height="474" rx="16" fill="url(#panel)" stroke="#c6d2d5" filter="url(#shadow)"/>
+<text x="482" y="120" fill="#237f8e" font-family="monospace" font-size="12" letter-spacing="2">02 / SYSTEM.INFO</text><path d="M482 139H1110" stroke="#b9d1d5"/>
+<text x="482" y="183" fill="#8a7b89" font-family="monospace" font-size="12">user@developer:~$ ./profile.sh</text><text x="482" y="230" fill="#211923" font-family="monospace" font-size="37" font-weight="bold">Samriddhi</text><text x="482" y="260" fill="#922d4c" font-family="monospace" font-size="16">Computer Science Student</text><text x="482" y="294" fill="#625866" font-family="monospace" font-size="13">Building strong foundations in software development.</text>
+<g font-family="monospace" font-size="12"><text x="482" y="344" fill="#237f8e">FOCUS</text><text x="615" y="344" fill="#342b37">Problem solving · Backend · Databases</text><text x="482" y="377" fill="#237f8e">LANGUAGES</text><text x="615" y="377" fill="#342b37">C · C++ · Java · SQL</text><text x="482" y="410" fill="#237f8e">TOOLS</text><text x="615" y="410" fill="#342b37">Git · GitHub · Linux · VS Code</text><text x="482" y="443" fill="#237f8e">EXPLORING</text><text x="615" y="443" fill="#342b37">UI/UX · Web · Data &amp; AI projects</text></g>
+<path d="M482 470H1110" stroke="#d7c8d3"/><text x="482" y="505" fill="#922d4c" font-family="monospace" font-size="12">SELECTED WORK</text><text x="482" y="531" fill="#514653" font-family="monospace" font-size="12">Mystery Analyzer  /  LinkLens  /  AI projects</text><text x="1110" y="578" text-anchor="end" fill="#8a7b89" font-family="monospace" font-size="10">PROFILE.SVG • 01.0</text>
+</g><path d="M34 14H360" stroke="url(#accent)" stroke-width="2"/>
+</svg>
