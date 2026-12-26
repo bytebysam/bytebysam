@@ -1,6 +1,6 @@
 <div align="center">
 
-# SAM
+# SAMRIDDHI
 
 **Curious by default.**  
 *Building to understand.*
