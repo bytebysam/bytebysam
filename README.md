@@ -1,6 +1,8 @@
 # Samriddhi
 
-Hi! I'm a Computer Science student. I enjoy learning new technologies and building projects while figuring things out along the way.
+Hi! I'm a Computer Science student. I enjoy learning new technologies and building projects along the way.
+
+![Currently learning: Docker and Containers](https://img.shields.io/badge/Currently_learning-Docker_%26_Containers-702C43?style=flat-square)
 
 ## Tech Stack
 
