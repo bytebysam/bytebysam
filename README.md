@@ -1,6 +1,8 @@
 # Samriddhi
 
-Hi! I'm a Computer Science student. I enjoy learning new technologies and building projects along the way.
+I'm a Computer Science student who enjoys building practical software and exploring how different technologies work together.
+
+My projects span full-stack development, AI and machine learning, web crawling, and developer tooling. I focus on understanding the problem, designing a useful workflow, and implementing solutions that are clear, maintainable, and practical.
 
 ![Currently learning: Docker and Containers](https://img.shields.io/badge/Currently_learning-Docker_%26_Containers-702C43?style=flat-square)
 
